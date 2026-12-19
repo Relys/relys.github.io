@@ -84,3 +84,5 @@ The app had a bunch of GTA V leftovers (cheats, an updater, Story Mode text) tha
 It's all at [github.com/Relys/GTAMOZA-VI](https://github.com/Relys/GTAMOZA-VI). That's MozaVI's source, the app, the RE probes and scripts, and the in-game test list. Credit to Goblin_Thug for GTA Moza Drive, which this is built on, and to ikt, whose Manual Transmission mod is where most of the driving model comes from.
 
 If you have a MOZA wheel and GTA VI running on PC, try it and tell me what breaks. I'm sure something will.
+
+If it saved you some time, or you just want to see more weird projects like this, you can toss a few bucks my way on [Patreon](https://www.patreon.com/sylerthecreator). It keeps the hardware budget alive.
