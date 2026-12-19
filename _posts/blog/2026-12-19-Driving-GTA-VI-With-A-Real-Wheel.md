@@ -85,4 +85,4 @@ It's all at [github.com/Relys/GTAMOZA-VI](https://github.com/Relys/GTAMOZA-VI). 
 
 If you have a MOZA wheel and GTA VI running on PC, try it and tell me what breaks. I'm sure something will.
 
-If it saved you some time, or you just want to see more weird projects like this, you can toss a few bucks my way on [Patreon](https://www.patreon.com/sylerthecreator). It keeps the hardware budget alive.
+If it saved you some time, or you just want to see more weird projects like this, you can toss a few bucks my way on [Patreon](https://www.patreon.com/sylerthecreator) or [Venmo](https://venmo.com/u/sylerclayton). It keeps the hardware budget alive.
