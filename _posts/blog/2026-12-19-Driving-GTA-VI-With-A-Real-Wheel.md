@@ -12,6 +12,10 @@ comments: true
 share: true
 ---
 
+Here's what it looks like:
+
+<video src="{{ site.baseurl }}/videos/gtamoza-vi-clip.mp4" controls playsinline preload="metadata" style="width:100%"></video>
+
 # Backstory
 I have a MOZA R5 base, an ES wheel, SR-P Lite pedals, and a lot of free time in December. GTA VI is out on consoles only, and the PC scene has been getting the Xbox version running through community runtimes. I dumped my own copy and wanted to drive it with a wheel. How hard could that be.
 
